@@ -1,0 +1,6 @@
+{
+  "appId": "com.zhreader.app",
+  "appName": "中文朗读器",
+  "webDir": "www",
+  "server": { "androidScheme": "https" }
+}
